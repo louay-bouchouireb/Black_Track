@@ -12,7 +12,6 @@ Its firmware runs a PID Control loop paired with 90 degree corner turn smoothing
 <ul>
 <li>PID Loop : Tuned for optimizing line tracking and improving stability</li>
 <li>Corner Detection : The robot detects 90 degree turns and runs a special sequence maneuver in order to optimise the turn and minimise loss</li>
-<li>Modularity : The robot has been specifically designed to be modular, allowing removal and easy access to any component and easy access </li>
 </ul>
 </p>
 <H2>Hardware</H2>
@@ -23,7 +22,8 @@ Its firmware runs a PID Control loop paired with 90 degree corner turn smoothing
 <li>Motors : 1000 RPM 12V N20</li>
 <li>Buck Converter : LM2596</li>
 </ul>
-  ### QTR-8 Sensor Array
+
+### QTR-8 Sensor Array
 
 | Channel | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
